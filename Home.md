@@ -2,6 +2,11 @@ Welcome to the UOrders_Server wiki!
 
 API 명세서
 
+
+***
+
+### 유학생용
+
 **홈**
 * [/home - 홈 화면 매장 조회](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%ED%99%88-%ED%99%94%EB%A9%B4-%EC%A1%B0%ED%9A%8C)
 
@@ -18,3 +23,10 @@ API 명세서
 
 **주문**
 * 주문하기
+
+***
+
+### 점주용
+
+**홈**
+
