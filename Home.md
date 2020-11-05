@@ -9,4 +9,4 @@ API 명세서
 
 * /cafe/1
 
-* 예시
+* [예시](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EC%98%88%EC%8B%9C)
