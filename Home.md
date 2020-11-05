@@ -13,5 +13,5 @@ API 명세서
 * [/users/cart - 장바구니 메뉴 삭제]()
 
 **카페**
-* [/cafe/{cafeIndex} - 카페 조회
+* [/cafe/{cafeIndex}]() - 카페 조회
 * [/cafe]
