@@ -29,25 +29,25 @@ API 명세서
 ### 점주용
 
 **계정**
-* [/ - 로그인]
+* [/ - 로그인](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 
-* [ - 회원가입]
+* [ - 회원가입](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
 
 **메인**
-* [/cafe/order - 주문 관리 조회]
+* [/cafe/order - 주문 관리 조회](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EC%A3%BC%EB%AC%B8-%EA%B4%80%EB%A6%AC-%EC%A1%B0%ED%9A%8C)
 
-* [/cafe/menu - 매장 관리 조회]
+* [/cafe/menu - 매장 관리 조회](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EB%A7%A4%EC%9E%A5-%EA%B4%80%EB%A6%AC-%EC%A1%B0%ED%9A%8C)
 
 **메뉴**
-* [/cafe/menu - 메뉴 추가]
+* [/cafe/menu - 메뉴 추가](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EB%A9%94%EB%89%B4-%EC%B6%94%EA%B0%80)
 
-* [/cafe/menu - 메뉴 수정]
+* [/cafe/menu - 메뉴 수정]()
 
 **주문**
-* [/alarm - 주문 도착 알람]
+* [/alarm - 주문 도착 알람](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EC%A3%BC%EB%AC%B8-%EB%8F%84%EC%B0%A9-%EC%95%8C%EB%9E%8C)
 
-* [/arrive - 주문 접수]
+* [/arrive - 주문 접수](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EC%A3%BC%EB%AC%B8-%EC%A0%91%EC%88%98)
 
-* [/tiket - 주문 완료]
+* [/tiket - 주문 완료](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EC%A3%BC%EB%AC%B8-%EC%99%84%EB%A3%8C)
 
 ***
