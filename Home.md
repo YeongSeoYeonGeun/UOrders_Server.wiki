@@ -1,5 +1,7 @@
 Welcome to the UOrders_Server wiki!
 
+Base URL : ec2-13-209-110-63.ap-northeast-2.compute.amazonaws.com
+
 API 명세서
 
 
