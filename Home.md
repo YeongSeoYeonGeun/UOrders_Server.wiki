@@ -28,8 +28,8 @@ API 명세서
 * [/cafe/{cafeIndex} - 매장 상세 조회](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EB%A7%A4%EC%9E%A5-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C)
 
 **주문**
-* [/orders - 주문 추가]()
-* [/orders - 주문 내역 조회]()
+* [/orders - 주문 추가](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EC%A3%BC%EB%AC%B8-%EC%B6%94%EA%B0%80)
+* [/orders - 주문 내역 조회](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EC%A3%BC%EB%AC%B8-%EB%82%B4%EC%97%AD-%EC%A1%B0%ED%9A%8C-%5B%EC%9C%A0%ED%95%99%EC%83%9D%5D)
 
 ***
 
