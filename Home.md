@@ -50,7 +50,7 @@ API 명세서
 **메뉴**
 * [/cafe/menu - 메뉴 조회](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EB%A7%A4%EB%89%B4-%EC%A1%B0%ED%9A%8C)
 * [/cafe/menu - 메뉴 추가](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EB%A9%94%EB%89%B4-%EC%B6%94%EA%B0%80)
-* [/cafe/menu - 메뉴 수정]()
+* [/cafe/menu - 메뉴 수정](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EB%A9%94%EB%89%B4-%EC%88%98%EC%A0%95)
 
 **주문**
 * [/cafe/alarm - 주문 도착 알람](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EC%A3%BC%EB%AC%B8-%EB%8F%84%EC%B0%A9-%EC%95%8C%EB%9E%8C)
