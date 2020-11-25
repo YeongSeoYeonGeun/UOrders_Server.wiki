@@ -10,7 +10,7 @@
 {
     "Content-Type": "application/json",
     "userIndex": 1,
-    "menuIndex": 1
+    "cartMenuIndex": 1
 }
 ```
 
