@@ -36,8 +36,8 @@ API 명세서
 ### 점주용
 
 **계정**
-* [/user/login - 로그인](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
-* [/user/signup - 회원가입](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
+* [/owner/login - 로그인](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
+* [/owner/signup - 회원가입](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
 
 **카페 정보**
 * [/cafe/inform - 카페 정보 수정]()
