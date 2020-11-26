@@ -30,7 +30,6 @@ API 명세서
 **메뉴** 
 * [/menu/cafeIndex={cafeIndex}1&menuIndex={menuIndex} - 메뉴 상세 조회](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EB%A9%94%EB%89%B4-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C)
 
-/post?post_id=6&key1=value1
 
 **주문**
 * [/orders - 주문 추가](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EC%A3%BC%EB%AC%B8-%EC%B6%94%EA%B0%80)
