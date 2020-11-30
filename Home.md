@@ -59,6 +59,6 @@ API 명세서
 
 **주문**
 * [/cafe/alarm - 주문 도착 알람](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EC%A3%BC%EB%AC%B8-%EB%8F%84%EC%B0%A9-%EC%95%8C%EB%9E%8C)
-* [/cafe/arrive - 주문 접수](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EC%A3%BC%EB%AC%B8-%EC%A0%91%EC%88%98)
+* [/order/{orderIndex} - 주문 접수](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EC%A3%BC%EB%AC%B8-%EC%A0%91%EC%88%98)
 
 ***
