@@ -23,6 +23,7 @@ API 명세서
 * [/users/cart - 장바구니 메뉴 추가](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88-%EB%A9%94%EB%89%B4-%EC%B6%94%EA%B0%80)
 * [/users/cart - 장바구니 메뉴 조회](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88-%EB%A9%94%EB%89%B4-%EC%A1%B0%ED%9A%8C)
 * [/users/cart - 장바구니 메뉴 삭제](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88-%EB%A9%94%EB%89%B4-%EC%82%AD%EC%A0%9C)
+* [/users/cart - 장바구니 비우기]()
 
 **카페**
 * [/cafe/{cafeIndex} - 매장 상세 조회](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EB%A7%A4%EC%9E%A5-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C)
