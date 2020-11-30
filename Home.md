@@ -28,7 +28,7 @@ API 명세서
 * [/cafe/{cafeIndex} - 매장 상세 조회](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EB%A7%A4%EC%9E%A5-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C)
 
 **메뉴** 
-* [/menu/cafeIndex={cafeIndex}1&menuIndex={menuIndex} - 메뉴 상세 조회](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EB%A9%94%EB%89%B4-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C)
+* [/menu/cafeIndex={cafeIndex}&menuIndex={menuIndex} - 메뉴 상세 조회](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EB%A9%94%EB%89%B4-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C)
 
 
 **주문**
