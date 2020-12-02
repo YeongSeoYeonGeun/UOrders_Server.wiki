@@ -36,6 +36,9 @@ API 명세서
 * [/orders - 주문 추가](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EC%A3%BC%EB%AC%B8-%EC%B6%94%EA%B0%80)
 * [/orders - 주문 내역 조회](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EC%A3%BC%EB%AC%B8-%EB%82%B4%EC%97%AD-%EC%A1%B0%ED%9A%8C-%5B%EC%9C%A0%ED%95%99%EC%83%9D%5D)
 
+**결제**
+* [/orders/pay - 결제]()
+
 ***
 
 ### 점주용
