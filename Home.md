@@ -17,7 +17,7 @@ API 명세서
 **유저**
 
 * [/users/login - 로그인](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8---%5B%EC%9C%A0%ED%95%99%EC%83%9D%EC%9A%A9%5D)
-* [/users/language - 언어 코드 변경]()
+* [/users/language - 언어 코드 변경](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EC%96%B8%EC%96%B4-%EB%B3%80%EA%B2%BD)
 * [/users/favorite - 즐겨찾는 매장 등록](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EC%A6%90%EA%B2%A8%EC%B0%BE%EB%8A%94-%EB%A7%A4%EC%9E%A5-%EB%93%B1%EB%A1%9D)
 * [/users/favorite - 즐겨찾는 매장 조회](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EC%A6%90%EA%B2%A8%EC%B0%BE%EB%8A%94-%EB%A7%A4%EC%9E%A5-%EC%A1%B0%ED%9A%8C)
 * [/users/favorite - 즐겨찾는 매장 등록 해제(삭제)](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EC%A6%90%EA%B2%A8%EC%B0%BE%EB%8A%94-%EB%A7%A4%EC%9E%A5-%EB%93%B1%EB%A1%9D-%ED%95%B4%EC%A0%9C)
