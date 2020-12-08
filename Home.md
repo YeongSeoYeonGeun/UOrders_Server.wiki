@@ -54,15 +54,15 @@ API 명세서
 
 **주문 관리**
 * [/orders/main - 주문 관리 조회](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EC%A3%BC%EB%AC%B8-%EA%B4%80%EB%A6%AC-%EC%A1%B0%ED%9A%8C)
-* [/cafe/order - 주문 완료 처리]()
+* [/orders/complete - 주문 완료 처리]()
 
 **메뉴**
-* [/cafe/menu - 메뉴 추가](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EB%A9%94%EB%89%B4-%EC%B6%94%EA%B0%80)
-* [/cafe/menu - 메뉴 수정](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EB%A9%94%EB%89%B4-%EC%88%98%EC%A0%95)
-* [/cafe/menu - 메뉴 삭제](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EB%A9%94%EB%89%B4-%EC%82%AD%EC%A0%9C)
+* [/owner/menu - 메뉴 추가](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EB%A9%94%EB%89%B4-%EC%B6%94%EA%B0%80)
+* [/owner/menu - 메뉴 수정](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EB%A9%94%EB%89%B4-%EC%88%98%EC%A0%95)
+* [/owner/menu - 메뉴 삭제](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EB%A9%94%EB%89%B4-%EC%82%AD%EC%A0%9C)
 
 **주문**
-* [/cafe/alarm - 주문 도착 알람](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EC%A3%BC%EB%AC%B8-%EB%8F%84%EC%B0%A9-%EC%95%8C%EB%9E%8C)
+* [/owner/alarm - 주문 도착 알람](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EC%A3%BC%EB%AC%B8-%EB%8F%84%EC%B0%A9-%EC%95%8C%EB%9E%8C)
 * [/order/{orderIndex} - 주문 접수](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EC%A3%BC%EB%AC%B8-%EC%A0%91%EC%88%98)
 
 **마이페이지**
