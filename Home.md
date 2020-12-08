@@ -53,7 +53,7 @@ API 명세서
 
 
 **주문 관리**
-* [/cafe/order - 주문 관리 조회](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EC%A3%BC%EB%AC%B8-%EA%B4%80%EB%A6%AC-%EC%A1%B0%ED%9A%8C)
+* [/orders/main - 주문 관리 조회](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EC%A3%BC%EB%AC%B8-%EA%B4%80%EB%A6%AC-%EC%A1%B0%ED%9A%8C)
 * [/cafe/order - 주문 완료 처리]()
 
 **메뉴**
