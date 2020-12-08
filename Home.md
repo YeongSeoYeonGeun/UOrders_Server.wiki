@@ -49,6 +49,9 @@ API 명세서
 
 * [/owner/cafe/{cafeIndex} - 메장 조회](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EB%A7%A4%EC%9E%A5-%EC%A1%B0%ED%9A%8C)
 
+* [/owner/{ownerIndex} - 메장 정보 조회]
+(https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EB%A7%A4%EC%9E%A5-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
+
 
 **주문 관리**
 * [/cafe/order - 주문 관리 조회](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EC%A3%BC%EB%AC%B8-%EA%B4%80%EB%A6%AC-%EC%A1%B0%ED%9A%8C)
