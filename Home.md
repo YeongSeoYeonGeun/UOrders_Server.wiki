@@ -54,7 +54,7 @@ API 명세서
 
 **주문 관리**
 * [/orders/main - 주문 관리 조회](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EC%A3%BC%EB%AC%B8-%EA%B4%80%EB%A6%AC-%EC%A1%B0%ED%9A%8C)
-* [/orders/complete - 주문 완료 처리]()
+* [/orders/complete - 주문 완료 처리](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EC%A3%BC%EB%AC%B8-%EC%99%84%EB%A3%8C-%EC%B2%98%EB%A6%AC)
 
 **메뉴**
 * [/owner/menu - 메뉴 추가](https://github.com/YeongSeoYeonGeun/UOrders_Server/wiki/%EB%A9%94%EB%89%B4-%EC%B6%94%EA%B0%80)
